@@ -194,8 +194,6 @@ object GlassRenderer {
 
 // ---------- Widget Glance ----------
 
-val TaskKey = ActionParameters.Key<String>("taskId")
-
 class TodoWidget : GlanceAppWidget() {
     override val sizeMode = SizeMode.Exact
 
